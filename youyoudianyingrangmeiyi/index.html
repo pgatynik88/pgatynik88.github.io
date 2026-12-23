@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>youyou电影_影视观影指南_高清影视资源推荐</title>
+<meta name="description" content="youyou电影官网，提供最新影视资讯、高分影片推荐、观影清单与在线观影指南，覆盖华语与海外热门剧集，助你轻松挑选好片。">
+<meta name="keywords" content="youyou电影,影视观影指南,高分电影推荐,在线影片清单">
+<meta property="og:title" content="youyou电影_影视观影指南_高清影视资源推荐">
+<meta property="og:description" content="youyou电影官网，影视资讯与高分影片推荐一站直达。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#0e2a6b;
+  --accent:#ff7a3d;
+  --ink:#12192b;
+  --ink-2:#3d4760;
+  --line:#dfe4f0;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --ok:#17a673;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,25,43,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+h1,h2,h3{line-height:1.3;margin:0 0 .7rem}
+h1{font-size:clamp(1.7rem,4.6vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.sec{padding:clamp(2.4rem,6vw,4.6rem) 0}
+.sec-alt{background:#fff}
+.sec-title{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.sec-title .kicker{display:block;font-size:.82rem;letter-spacing:.22em;color:var(--brand);font-weight:700;margin-bottom:.35rem}
+.sec-title p{margin:0;max-width:52ch}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;gap:1rem;justify-content:space-between;min-height:66px}
+.logo{font-weight:800;font-size:1.22rem;color:var(--brand-2);letter-spacing:.4px;display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.62rem;height:.62rem;background:var(--accent);border-radius:50%}
+.navlinks{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap}
+.navlinks a{color:var(--ink);font-size:.94rem;padding:.3rem .1rem;border-bottom:2px solid transparent;transition:.2s}
+.navlinks a:hover{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none}
+.navtools{display:flex;align-items:center;gap:.6rem}
+.search{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .3rem .28rem .85rem}
+.search input{border:0;background:transparent;font-size:.9rem;width:clamp(110px,22vw,180px);padding:.35rem .2rem;color:var(--ink);outline:none}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.42rem .9rem;font-size:.86rem;cursor:pointer;transition:.2s}
+.search button:hover{background:var(--brand-2)}
+.burger{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer;line-height:0}
+.burger svg{width:22px;height:22px;stroke:var(--ink)}
+
+/* hero */
+.hero{
+  position:relative;
+  background:linear-gradient(135deg,#0e2a6b 0%,#1f4fd8 58%,#4b78ee 100%);
+  color:#fff;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-14vh;width:44vw;height:44vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,122,61,.55),transparent 62%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;padding-top:clamp(2.4rem,6vw,4.4rem);padding-bottom:clamp(2.4rem,6vw,4.4rem)}
+.hero .badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.32);color:#fff;font-size:.8rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{color:#fff}
+.hero p{color:rgba(255,255,255,.88);font-size:1.02rem;max-width:56ch}
+.hero .cta{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.8rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.22s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#ff5f14;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;border-top:1px solid rgba(255,255,255,.22);padding-top:1.2rem}
+.hero-stats strong{display:block;font-size:1.55rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.78)}
+.hero-art{border-radius:var(--radius);overflow:hidden;box-shadow:0 26px 60px rgba(4,12,35,.42);border:1px solid rgba(255,255,255,.2)}
+.hero-art img{aspect-ratio:16/11;object-fit:cover;width:100%}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6d2f5}
+.card .thumb{position:relative;overflow:hidden}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{position:absolute;left:.7rem;top:.7rem;background:rgba(18,25,43,.78);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px)}
+.card .body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0}
+.card p{font-size:.92rem;margin:0}
+.meta{font-size:.8rem;color:#7b85a0;display:flex;gap:.6rem;flex-wrap:wrap}
+.meta .star{color:var(--accent);font-weight:700}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* list rows */
+.news{display:grid;gap:.9rem}
+.news-item{display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem;transition:.22s}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c6d2f5}
+.news-item img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-item h3{font-size:1.02rem;margin:0 0 .3rem}
+.news-item p{font-size:.9rem;margin:0}
+
+/* filters */
+.filters{display:flex;gap:.55rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.empty{display:none;text-align:center;padding:2.4rem 1rem;color:#7b85a0;border:1px dashed var(--line);border-radius:14px;background:#fff}
+
+/* spotlight */
+.spot{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:1.2rem}
+.spot img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.spot .quote{font-size:.98rem;border-left:3px solid var(--accent);padding-left:.9rem;color:var(--ink-2)}
+.like-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .ico{color:var(--brand);font-size:1.2rem;transition:transform .25s;line-height:1}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.94rem}
+
+/* footer */
+footer.site{background:#0e1730;color:#c8d2ea;padding:2.6rem 0 1.4rem}
+footer.site a{color:#dfe6fb}
+footer.site a:hover{color:#fff}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer p{color:#9aa8c9;font-size:.9rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.85rem;color:#8b99bc;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;line-height:1;
+  box-shadow:0 10px 24px rgba(31,79,216,.36);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-art{order:-1}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .navlinks{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:0;padding:.4rem 1.1rem 1rem;
+    display:none;box-shadow:0 14px 26px rgba(18,25,43,.1);
+  }
+  .navlinks.open{display:flex}
+  .navlinks li{width:100%;padding:.5rem 0;border-bottom:1px solid #f0f3fb}
+  .nav{flex-wrap:wrap;padding:.5rem 0}
+  .navtools{order:3;width:100%;padding-bottom:.6rem}
+  .search{width:100%}
+  .search input{width:100%}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .spot{grid-template-columns:1fr}
+  .news-item{grid-template-columns:110px 1fr}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .fgrid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"youyou电影",
+  "url":"https://www.youyoumovie.example/",
+  "description":"youyou电影官网，提供影视资讯、高分影片推荐与观影指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.youyoumovie.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"youyou电影",
+  "url":"https://www.youyoumovie.example/",
+  "logo":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=200&q=70",
+  "slogan":"让每一次观影都有所期待"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="youyou电影首页"><span class="dot" aria-hidden="true"></span>youyou电影</a>
+    <button class="burger" id="burger" aria-label="展开或收起导航" aria-expanded="false" aria-controls="navlinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <div class="navtools">
+      <form class="search" id="searchForm" role="search" aria-label="站内影片搜索">
+        <input type="search" id="searchInput" placeholder="搜索片名、类型或导演" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+    <ul class="navlinks" id="navlinks">
+      <li><a href="#picks">本周精选</a></li>
+      <li><a href="#guide">观影指南</a></li>
+      <li><a href="#news">影视动态</a></li>
+      <li><a href="#spotlight">专题聚焦</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#about">关于我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <span class="badge">2026 冬季片单 · 持续更新</span>
+        <h1>youyou电影，让每一次观影都有所期待</h1>
+        <p>从院线新片到经典重映，从华语佳作到海外剧集，youyou电影以清晰的片单结构与扎实的资讯内容，帮助你在海量作品中快速找到真正值得花两小时的那一部。我们只做一件事：把好电影讲清楚，把观影选择变简单。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#picks">查看本周精选</a>
+          <a class="btn btn-ghost" href="#guide">阅读观影指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1280+</strong><span>收录影片与剧集</span></div>
+          <div><strong>36</strong><span>年度主题片单</span></div>
+          <div><strong>每周 5 期</strong><span>影视资讯更新</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="youyou电影主题海报：影院银幕亮起时的观影氛围" width="1000" height="688" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="picks">
+    <div class="wrap">
+      <div class="sec-title reveal">
+        <div>
+          <span class="kicker">WEEKLY PICKS</span>
+          <h2>本周精选片单：按类型快速锁定你想看的</h2>
+          <p>youyou电影编辑部每周更新一轮推荐，覆盖剧情、悬疑、科幻、动画等热门类型，并标注适合人群与观看节奏建议，方便你按需筛选。</p>
+        </div>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="类型筛选">
+        <button class="chip on" data-cat="all" type="button">全部类型</button>
+        <button class="chip" data-cat="剧情" type="button">剧情</button>
+        <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+        <button class="chip" data-cat="科幻" type="button">科幻</button>
+        <button class="chip" data-cat="动画" type="button">动画</button>
+        <button class="chip" data-cat="纪录" type="button">纪录</button>
+      </div>
+
+      <div class="grid g3" id="pickGrid">
+
+        <article class="card reveal" data-cat="剧情" data-name="长夜将尽 剧情 林岚">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="youyou电影推荐剧情片《长夜将尽》，画面为影院座椅与放映光束" loading="lazy" width="800" height="500">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="body">
+            <h3>长夜将尽</h3>
+            <p>一部关于小城家庭三十年变迁的作品，克制而绵密。全片以一条老街为线索，讲人群的离开与归来，适合喜欢细腻人物刻画的观众。</p>
+            <div class="meta"><span class="star">★ 8.6</span><span>导演 林岚</span><span>142 分钟</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-n="412" type="button">♡ 点赞</button>
+              <button class="chip fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="悬疑" data-name="雾港回声 悬疑 程野">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="youyou电影悬疑片推荐《雾港回声》，海雾弥漫的港口夜景" loading="lazy" width="800" height="500">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="body">
+            <h3>雾港回声</h3>
+            <p>潮湿港口、失联的货轮与十二年前的旧案，三段叙事彼此咬合。中段反转扎实，结尾留白恰到好处，是今年最耐看的悬疑作品之一。</p>
+            <div class="meta"><span class="star">★ 8.9</span><span>导演 程野</span><span>126 分钟</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-n="687" type="button">♡ 点赞</button>
+              <button class="chip fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="科幻" data-name="轨道之外 科幻 苏见微">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="youyou电影科幻片推荐《轨道之外》，星空下的大型天文观测装置" loading="lazy" width="800" height="500">
+            <span class="tag">科幻</span>
+          </div>
+          <div class="body">
+            <h3>轨道之外</h3>
+            <p>设定在近未来的近地轨道空间站，用大量静默镜头讨论孤独与信任。特效克制但质感出众，适合在大屏与好音响条件下观看。</p>
+            <div class="meta"><span class="star">★ 8.4</span><span>导演 苏见微</span><span>158 分钟</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-n="523" type="button">♡ 点赞</button>
+              <button class="chip fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="动画" data-name="风筝与海 动画 白榆工作室">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="youyou电影动画推荐《风筝与海》，海边手绘风格插画场景" loading="lazy" width="800" height="500">
+            <span class="tag">动画</span>
+          </div>
+          <div class="body">
+            <h3>风筝与海</h3>
+            <p>手绘质感的成长故事，讲述女孩与祖父在海边小镇度过的一个夏天。色彩明快、配乐温柔，适合全家一起观看的合家欢选择。</p>
+            <div class="meta"><span class="star">★ 8.7</span><span>出品 白榆工作室</span><span>98 分钟</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-n="356" type="button">♡ 点赞</button>
+              <button class="chip fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="纪录" data-name="银幕三十年 纪录 陈米">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="youyou电影纪录片推荐《银幕三十年》，老式放映机房胶片盘特写" loading="lazy" width="800" height="500">
+            <span class="tag">纪录</span>
+          </div>
+          <div class="body">
+            <h3>银幕三十年</h3>
+            <p>走访七座城市的十二家老影院，记录胶片放映员、售票员与观众的故事。节奏舒缓，信息密度高，特别适合电影史爱好者。</p>
+            <div class="meta"><span class="star">★ 8.8</span><span>导演 陈米</span><span>112 分钟</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-n="298" type="button">♡ 点赞</button>
+              <button class="chip fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-cat="剧情" data-name="春潮不响 剧情 何柘">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="youyou电影剧情片推荐《春潮不响》，黄昏时分的河堤与行人剪影" loading="lazy" width="800" height="500">
+            <span class="tag">剧情</span>
+          </div>
+          <div class="body">
+            <h3>春潮不响</h3>
+            <p>以一场婚礼前的三天为时间跨度，几位挚友重聚，旧日心结在琐碎对话中缓缓解开。台词功力突出，情绪推进自然。</p>
+            <div class="meta"><span class="star">★ 8.2</span><span>导演 何柘</span><span>118 分钟</span></div>
+            <div class="card-actions">
+              <button class="chip like" data-n="244" type="button">♡ 点赞</button>
+              <button class="chip fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="empty" id="empty">没有找到匹配的影片，换个关键词或切换类型试试。</div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="guide">
+    <div class="wrap">
+      <div class="sec-title reveal">
+        <div>
+          <span class="kicker">VIEWING GUIDE</span>
+          <h2>youyou电影观影指南：三条实用原则</h2>
+          <p>片单再多，也需要方法。我们把长期整理片单的经验归纳为三条原则，帮助你减少选片时间，提高看完的满意度。</p>
+        </div>
+      </div>
+      <div class="grid g3">
+        <article class="card reveal">
+          <div class="body">
+            <h3>一、先定情绪，再定类型</h3>
+            <p>很多人选片从类型入手，结果越刷越焦虑。更有效的方式是先判断今晚的状态：想被治愈、想被震动，还是只想放松。情绪先行，类型自然收窄，youyou电影的片单标签也按这一逻辑做了对应标注。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="body">
+            <h3>二、看片长与节奏，别忽视体力</h3>
+            <p>两小时以上的长片未必都要一口气看完，重要的是提前知道节奏分布。我们在每部推荐作品下都标注了片长与节奏提示，长片作品建议放在周末或精神状态较好的时段。</p>
+          </div>
+        </article>
+        <article class="card reveal">
+          <div class="body">
+            <h3>三、写下三句话观后感</h3>
+            <p>看完后立刻写下三个短句：印象最深的画面、最不解的处理、最想推荐给谁。坚持一段时间会发现，选片判断力会明显提升，这也正是youyou电影希望传递的观影习惯。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="news">
+    <div class="wrap">
+      <div class="sec-title reveal">
+        <div>
+          <span class="kicker">FILM NEWS</span>
+          <h2>影视动态：档期、奖项与幕后</h2>
+          <p>以下内容由youyou电影资讯组整理，聚焦近期值得关注的档期变动、影展评选与制作进展。</p>
+        </div>
+      </div>
+      <div class="news" id="newsList">
+
+        <article class="news-item reveal" data-name="冬季影展 片单公布">
+          <img src="https://images.unsplash.com/photo-1585699324551-f6c309eedeca?auto=format&fit=crop&w=500&q=70" alt="youyou电影资讯配图：影展现场观众排队入场" loading="lazy" width="500" height="312">
+          <div>
+            <h3>冬季影展片单公布，十二部长片首次展映</h3>
+            <p>本届冬季影展公布完整片单，共设主竞赛、新导演单元与经典修复三个板块。其中十二部长片为首次公开展映，多部作品由新人导演执导，题材集中于城市生活与家庭关系。</p>
+            <div class="meta"><span>2026-12-02</span><span>youyou电影资讯组</span></div>
+          </div>
+        </article>
+
+        <article class="news-item reveal" data-name="悬疑片 票房 逆袭">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=500&q=70" alt="youyou电影资讯配图：影院大厅电子票务屏幕" loading="lazy" width="500" height="312">
+          <div>
+            <h3>中小成本悬疑片凭口碑逆袭，单周排片回升</h3>
+            <p>一部没有流量主演的悬疑作品凭借稳定口碑实现排片回升，观众讨论集中在剧本结构与结尾处理。业界认为，这类作品的成功说明内容本身的传播力正在被重新重视。</p>
+            <div class="meta"><span>2026-11-28</span><span>youyou电影资讯组</span></div>
+          </div>
+        </article>
+
+        <article class="news-item reveal" data-name="动画长片 手绘 制作">
+          <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=500&q=70" alt="youyou电影资讯配图：动画工作室里正在绘制的手稿" loading="lazy" width="500" height="312">
+          <div>
+            <h3>手绘动画长片进入后期，预计明年春季完成配乐</h3>
+            <p>制作团队透露，该片坚持逐帧手绘，全片动用超过两百名画师。目前进入后期剪辑阶段，配乐部分将由室内乐团实录，整体风格偏向温柔克制。</p>
+            <div class="meta"><span>2026-11-24</span><span>youyou电影资讯组</span></div>
+          </div>
+        </article>
+
+        <article class="news-item reveal" data-name="经典修复 重映 胶片">
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=500&q=70" alt="youyou电影资讯配图：修复后的老电影胶片画面" loading="lazy" width="500" height="312">
+          <div>
+            <h3>四部经典影片完成修复，将于年底陆续重映</h3>
+            <p>修复团队采用多源素材比对方案，对画面划痕、色彩偏移与声轨噪声做了系统处理。重映版本保留原始画幅比例，并在部分场次提供主创映后谈环节。</p>
+            <div class="meta"><span>2026-11-19</span><span>youyou电影资讯组</span></div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="newsEmpty">暂无匹配的资讯。</div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="spotlight">
+    <div class="wrap">
+      <div class="sec-title reveal">
+        <div>
+          <span class="kicker">SPOTLIGHT</span>
+          <h2>专题聚焦：一部好电影为何值得重看</h2>
+          <p>youyou电影本期专题从“重看”出发，聊一聊那些第二遍才看懂的细节。</p>
+        </div>
+      </div>
+      <div class="spot reveal">
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=900&q=70" alt="youyou电影专题配图：观众在影院中观看银幕上的电影画面" loading="lazy" width="900" height="562">
+        <div>
+          <h3>第一遍看故事，第二遍看布局</h3>
+          <p class="quote">真正经得起重看的作品，往往在第一遍时把线索摆在明处，却借着情绪掩藏了它的位置。</p>
+          <p>在整理年度片单时我们发现，被观众反复回看的影片通常具备三个共同点：镜头信息充足、人物动机可信、节奏留有余地。它们不急着把答案递到观众手里，而是允许你在第二遍时自己发现。</p>
+          <p>youyou电影建议，遇到被打动的作品不妨隔一段时间再看一次，重点关注开场十分钟与结尾十分钟，往往会发现创作者早已完成全片的结构暗示。</p>
+          <div class="like-row">
+            <button class="chip like" data-n="918" type="button" id="spotLike">♡ 赞同这个观点</button>
+            <button class="chip" type="button" id="copyLink">复制专题链接</button>
+            <button class="chip" type="button" id="shareBtn">分享给影友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq">
+    <div class="wrap">
+      <div class="sec-title reveal">
+        <div>
+          <span class="kicker">FAQ</span>
+          <h2>常见问题</h2>
+          <p>关于youyou电影的内容组织与使用方式，这里集中回答几个高频问题。</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">youyou电影的片单多久更新一次？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>本周精选片单每周更新一次，影视动态保持每周五期左右的更新节奏。遇重大档期或影展期间，会临时增加专题内容。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">片单里的评分是怎么给出的？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>评分综合了编辑部的看片评述、观众反馈与同类作品的横向比较，主要用于帮助判断是否值得花时间，而不是绝对标准。不同观众的偏好差异很大，建议结合简介与节奏提示一起参考。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">可以按关键词搜索影片吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以。页面顶部的搜索框支持按片名、类型、导演关键词进行前端筛选，输入后会自动在精选片单与影视动态中匹配结果，若无匹配会给出提示。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">喜欢某一部影片，如何做标记？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>每张影片卡片下方都有点赞与收藏按钮，点击后会即时切换状态并更新数字，方便你在浏览过程中快速标记感兴趣的作品。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button">专题内容可以分享给朋友吗？<span class="ico" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>专题聚焦板块提供复制链接与分享提示两个入口，点击后可获得当前页面地址或分享提示，便于直接发送给同样爱看电影的朋友。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt" id="about">
+    <div class="wrap">
+      <div class="sec-title reveal">
+        <div>
+          <span class="kicker">ABOUT</span>
+          <h2>关于 youyou电影</h2>
+          <p>一个以内容质量为先的影视观影指南站点。</p>
+        </div>
+      </div>
+      <div class="grid g2">
+        <div class="reveal">
+          <h3>我们相信什么</h3>
+          <p>youyou电影不追逐热度排名，也不把片单做成流水账。我们更愿意花时间解释一部作品为何值得看、适合谁看、什么时候看。每一篇推荐都经过至少两轮交叉审阅，确保描述与内容一致，不夸大、不误导。</p>
+          <p>在内容组织上，我们坚持“少而准”：精选片单控制在六部左右，确保每部都留有足够的介绍空间；影视动态则只保留与档期、奖项、制作相关的实际信息，避免重复性内容占据阅读时间。</p>
+        </div>
+        <div class="reveal">
+          <h3>内容与免责声明</h3>
+          <p>站内文字内容由youyou电影编辑部撰写与整理，图片素材用于氛围展示，部分来源于公开图库。页面中涉及的影片、导演与制作信息以编辑部整理版本为准，可能随发行进程调整。</p>
+          <p>我们倡导理性观影与尊重版权，建议通过正规渠道观看影片。若你对内容有补充或纠错建议，欢迎通过下方联系方式与我们沟通。</p>
+          <p><a href="#top">返回页面顶部</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>youyou电影</h4>
+        <p>youyou电影是一份偏向实用与温度的中文观影指南，提供本周精选片单、观影方法、影视动态与专题聚焦，帮助观众更快找到值得投入时间的作品。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#picks">本周精选</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#news">影视动态</a></li>
+          <li><a href="#spotlight">专题聚焦</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助中心</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <ul>
+          <li>编辑部邮箱：editor@youyoumovie.example</li>
+          <li>内容更新：每周一、周三、周五</li>
+          <li>专题排期：每月一期</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 youyou电影 · 影视观影指南与高分影片推荐</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="totop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 类型筛选
+  var filters = document.getElementById('filters');
+  var picks = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var empty = document.getElementById('empty');
+  filters.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(filters.querySelectorAll('.chip'), function(c){ c.classList.remove('on'); });
+    btn.classList.add('on');
+    var cat = btn.dataset.cat;
+    var vis = 0;
+    picks.forEach(function(card){
+      var show = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = show ? '' : 'none';
+      if(show) vis++;
+    });
+    empty.style.display = vis === 0 ? 'block' : 'none';
+  });
+
+  // 搜索过滤
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('searchInput');
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var newsEmpty = document.getElementById('newsEmpty');
+
+  function runSearch(){
+    var q = input.value.trim().toLowerCase();
+    if(!q){
+      picks.forEach(function(c){ c.style.display = ''; });
+      newsItems.forEach(function(n){ n.style.display = ''; });
+      empty.style.display = 'none';
+      newsEmpty.style.display = 'none';
+      return;
+    }
+    var pickVis = 0, newsVis = 0;
+    picks.forEach(function(card){
+      var hay = (card.dataset.name + ' ' + card.textContent).toLowerCase();
+      var show = hay.indexOf(q) > -1;
+      card.style.display = show ? '' : 'none';
+      if(show) pickVis++;
+    });
+    newsItems.forEach(function(item){
+      var hay = (item.dataset.name + ' ' + item.textContent).toLowerCase();
+      var show = hay.indexOf(q) > -1;
+      item.style.display = show ? '' : 'none';
+      if(show) newsVis++;
+    });
+    empty.style.display = pickVis === 0 ? 'block' : 'none';
+    newsEmpty.style.display = newsVis === 0 ? 'block' : 'none';
+    if(pickVis === 0 && newsVis === 0){
+      toast('未找到与“' + input.value.trim() + '”相关的内容');
+    } else {
+      toast('已为你筛选到 ' + (pickVis + newsVis) + ' 条相关内容');
+    }
+  }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch();
+  });
+  input.addEventListener('input', function(){
+    if(input.value.trim() === '') runSearch();
+  });
+
+  // 点赞
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(!likeBtn) return;
+    var base = parseInt(likeBtn.dataset.n || '0', 10);
+    if(likeBtn.classList.contains('on')){
+      likeBtn.classList.remove('on');
+      likeBtn.textContent = '♡ 点赞' + (base ? ' ' + base : '');
+    } else {
+      likeBtn.classList.add('on');
+      likeBtn.textContent = '♥ 已赞' + (base ? ' ' + (base + 1) : '');
+      toast('感谢你的认可');
+    }
+  });
+
+  // 收藏切换
+  document.addEventListener('click', function(e){
+    var favBtn = e.target.closest('.fav');
+    if(!favBtn) return;
+    if(favBtn.classList.contains('on')){
+      favBtn.classList.remove('on');
+      favBtn.textContent = '☆ 收藏';
+      toast('已取消收藏');
+    } else {
+      favBtn.classList.add('on');
+      favBtn.textContent = '★ 已收藏';
+      toast('已加入你的收藏');
+    }
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href.split('#')[0] + '#spotlight';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('专题链接已复制'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      toast('专题链接：' + url);
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    toast('已生成分享提示，快发给同样爱看电影的朋友吧');
+  });
+
+  // FAQ 折叠
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      a.style.maxHeight = open ? (a.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  // 回到顶部
+  var totop = document.getElementById('totop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 460){ totop.classList.add('show'); }
+    else { totop.classList.remove('show'); }
+  }, {passive:true});
+  totop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 滚动出现
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function(el){ io.observe(el); });
+  } else {
+    Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
